@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue Feature"
+  short_description: "Build/refactor Vue3+TS features"
+  default_prompt: "Implement or refactor a Vue 3 + TypeScript feature with clear module boundaries, typed state/data flow, and tests for critical paths."
